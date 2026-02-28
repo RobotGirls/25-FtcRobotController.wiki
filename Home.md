@@ -1,8 +1,8 @@
-Welcome to the 25-FtcRobotController wiki!
+Welcome to the 25-FtcRobotController wiki! :D
 
 
 **HERE IS ALL THE PAGES **
 
-Glossary
-- WORDS
--vocabulary
+Glossary📑
+-words
+-vocabulary 
