@@ -5,7 +5,7 @@ Welcome to the 25-FtcRobotController wiki! :D
 
 Glossary📑
 
--words,vocabulary 
+-words, vocabulary 
 
 Basic code🧑‍💻
 
