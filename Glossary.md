@@ -5,7 +5,7 @@
 
 > Op Modes
 
-**Words**
+**Key Words**
 > Classes:
 
 > Methods:
