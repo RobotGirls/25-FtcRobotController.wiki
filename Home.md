@@ -9,6 +9,10 @@ Glossary📑
 
 Basic code🧑‍💻
 
--all the codes 
+-JAVA Basics
 
-Systems🛤️
+Teleop 🎮
+
+Autonomous 🤖
+
+
