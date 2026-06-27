@@ -11,3 +11,5 @@ Welcome to the 25-FtcRobotController wiki! :D
 - 🎮 [TeleOp](https://github.com/RobotGirls/25-FtcRobotController/wiki/3.0-Teleops)
 
 - 🤖 [Autonomous](https://github.com/RobotGirls/25-FtcRobotController/wiki/4.0-Roadrunner-and-Autonomous)
+
+- [Sensors](https://github.com/RobotGirls/25-FtcRobotController/wiki/5.0-Sensors!!!)
