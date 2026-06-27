@@ -13,3 +13,5 @@ Welcome to the 25-FtcRobotController wiki! :D
 - 🤖 [Autonomous](https://github.com/RobotGirls/25-FtcRobotController/wiki/4.0-Roadrunner-and-Autonomous)
 
 - [Sensors](https://github.com/RobotGirls/25-FtcRobotController/wiki/5.0-Sensors!!!)
+
+- [Github Usage Management] (https://github.com/RobotGirls/25-FtcRobotController/wiki/6.0-Github-Usage-Management)
