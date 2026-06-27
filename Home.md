@@ -2,7 +2,7 @@ Welcome to the 25-FtcRobotController wiki! :D
 
 ## HERE ARE ALL THE PAGES
 
-- 📑 [1.0 Glossary and Introduction](Glossary)
+- 📑 [Glossary](1.0 Glossary and Introduction)
 
 - 🧑‍💻 [Basic Code](Basic-Code)
 
