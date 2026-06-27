@@ -8,6 +8,6 @@ Welcome to the 25-FtcRobotController wiki! :D
 
 - [Intro to FTC] (https://github.com/RobotGirls/25-FtcRobotController/wiki/2.5-Setup-and-Intro-to-FTC)
 
-- 🎮 [TeleOp](TeleOp)
+- 🎮 [TeleOp](https://github.com/RobotGirls/25-FtcRobotController/wiki/3.0-Teleops)
 
 - 🤖 [Autonomous](Autonomous)
