@@ -1,18 +1,13 @@
 Welcome to the 25-FtcRobotController wiki! :D
 
+## HERE ARE ALL THE PAGES
 
-**HERE IS ALL THE PAGES **
+- 📑 [Glossary](Glossary)
+  - Words and vocabulary
 
-Glossary📑
+- 🧑‍💻 [Basic Code](Basic-Code)
+  - Java Basics
 
--words, vocabulary 
+- 🎮 [TeleOp](TeleOp)
 
-Basic code🧑‍💻
-
--JAVA Basics
-
-Teleop 🎮
-
-Autonomous 🤖
-
-
+- 🤖 [Autonomous](Autonomous)
