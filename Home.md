@@ -6,6 +6,8 @@ Welcome to the 25-FtcRobotController wiki! :D
 
 - 🧑‍💻 [Basic Code](https://github.com/RobotGirls/25-FtcRobotController/wiki/2.0-Basic-Code-(JAVA-Knowledge,-Syntax,-Etc.))
 
+- [Intro to FTC] (https://github.com/RobotGirls/25-FtcRobotController/wiki/2.5-Setup-and-Intro-to-FTC)
+
 - 🎮 [TeleOp](TeleOp)
 
 - 🤖 [Autonomous](Autonomous)
